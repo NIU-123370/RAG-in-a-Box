@@ -1,37 +1,26 @@
 <div align="center">
 
 <div style="margin: 20px 0;">
-  <img src="./assets/logo.png" width="120" height="120" alt="RAG-Anything Logo" style="border-radius: 20px; box-shadow: 0 8px 32px rgba(0, 217, 255, 0.3);">
+  <img src="./assets/logo.png" width="120" height="120" alt="RAG-in-a-Box Logo" style="border-radius: 20px; box-shadow: 0 8px 32px rgba(0, 217, 255, 0.3);">
 </div>
 
-# 🚀 RAG-Anything: All-in-One RAG Framework
-
-<a href="https://trendshift.io/repositories/14959" target="_blank"><img src="https://trendshift.io/api/badge/repositories/14959" alt="HKUDS%2FRAG-Anything | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+# 🚀 RAG-in-a-Box: 一体化多模态RAG知识系统
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+RAG-Anything;Next-Gen+Multimodal+RAG+System;Powered+by+Advanced+AI+Technology" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=RAG-in-a-Box;多模态文档处理+知识图谱+智能检索;Powered+by+LightRAG" alt="Typing Animation" />
 </div>
 
 <div align="center">
   <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 25px; text-align: center;">
     <p>
-      <a href='https://github.com/HKUDS/RAG-Anything'><img src='https://img.shields.io/badge/🔥Project-Page-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e'></a>
+      <a href='https://github.com/HKUDS/RAG-Anything'><img src='https://img.shields.io/badge/🔥项目-主页-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e'></a>
       <a href='https://arxiv.org/abs/2510.12323'><img src='https://img.shields.io/badge/📄arXiv-2510.12323-ff6b6b?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=1a1a2e'></a>
-      <a href='https://github.com/HKUDS/LightRAG'><img src='https://img.shields.io/badge/⚡Based%20on-LightRAG-4ecdc4?style=for-the-badge&logo=lightning&logoColor=white&labelColor=1a1a2e'></a>
+      <a href='https://github.com/HKUDS/LightRAG'><img src='https://img.shields.io/badge/⚡基于-LightRAG-4ecdc4?style=for-the-badge&logo=lightning&logoColor=white&labelColor=1a1a2e'></a>
     </p>
     <p>
-      <a href="https://github.com/HKUDS/RAG-Anything/stargazers"><img src='https://img.shields.io/github/stars/HKUDS/RAG-Anything?color=00d9ff&style=for-the-badge&logo=star&logoColor=white&labelColor=1a1a2e' /></a>
-      <img src="https://img.shields.io/badge/🐍Python-3.10-4ecdc4?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e">
-      <a href="https://pypi.org/project/raganything/"><img src="https://img.shields.io/pypi/v/raganything.svg?style=for-the-badge&logo=pypi&logoColor=white&labelColor=1a1a2e&color=ff6b6b"></a>
-      <a href="https://github.com/astral-sh/uv"><img src="https://img.shields.io/badge/⚡uv-Ready-ff6b6b?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e"></a>
-    </p>
-    <p>
-      <a href="https://discord.gg/yF2MmDJyGJ"><img src="https://img.shields.io/badge/💬Discord-Community-7289da?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1a2e"></a>
-      <a href="https://github.com/HKUDS/RAG-Anything/issues/7"><img src="https://img.shields.io/badge/💬WeChat-Group-07c160?style=for-the-badge&logo=wechat&logoColor=white&labelColor=1a1a2e"></a>
-    </p>
-    <p>
-      <a href="README_zh.md"><img src="https://img.shields.io/badge/🇨🇳中文版-1a1a2e?style=for-the-badge"></a>
-      <a href="README.md"><img src="https://img.shields.io/badge/🇺🇸English-1a1a2e?style=for-the-badge"></a>
+      <img src="https://img.shields.io/badge/🐍Python-3.10+-4ecdc4?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e">
+      <img src="https://img.shields.io/badge/⚛️React-18-61dafb?style=for-the-badge&logo=react&logoColor=white&labelColor=1a1a2e">
+      <img src="https://img.shields.io/badge/⚡Vite-5-646cff?style=for-the-badge&logo=vite&logoColor=white&labelColor=1a1a2e">
     </p>
   </div>
 </div>
@@ -42,83 +31,49 @@
   <div style="width: 100%; height: 2px; margin: 20px 0; background: linear-gradient(90deg, transparent, #00d9ff, transparent);"></div>
 </div>
 
-<div align="center">
-  <a href="#-quick-start" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Quick%20Start-Get%20Started%20Now-00d9ff?style=for-the-badge&logo=rocket&logoColor=white&labelColor=1a1a2e">
-  </a>
-</div>
-
 ---
 
-<div align="center">
-  <table>
-    <tr>
-      <td style="vertical-align: middle;">
-        <img src="./assets/LiteWrite.png"
-             width="56"
-             height="56"
-             alt="LiteWrite"
-             style="border-radius: 12px;" />
-      </td>
-      <td style="vertical-align: middle; padding-left: 12px;">
-        <a href="https://litewrite.ai">
-          <img src="https://img.shields.io/badge/🚀%20LiteWrite-AI%20Native%20LaTeX%20Editor-ff6b6b?style=for-the-badge&logoColor=white&labelColor=1a1a2e">
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+## 🌟 系统概述
 
----
-
-## 🎉 News
-- [X] [2025.10]🎯📢 🚀 We have released the technical report of [RAG-Anything](http://arxiv.org/abs/2510.12323). Access it now to explore our latest research findings.
-- [X] [2025.08]🎯📢 🔍 RAG-Anything now features **VLM-Enhanced Query** mode! When documents include images, the system seamlessly integrates them into VLM for advanced multimodal analysis, combining visual and textual context for deeper insights.
-- [X] [2025.07]🎯📢 RAG-Anything now features a [context configuration module](docs/context_aware_processing.md), enabling intelligent integration of relevant contextual information to enhance multimodal content processing.
-- [X] [2025.07]🎯📢 🚀 RAG-Anything now supports multimodal query capabilities, enabling enhanced RAG with seamless processing of text, images, tables, and equations.
-- [X] [2025.07]🎯📢 🎉 RAG-Anything has reached 1k🌟 stars on GitHub! Thank you for your incredible support and valuable contributions to the project.
-
----
-
-## 🌟 System Overview
-
-*Next-Generation Multimodal Intelligence*
+*下一代多模态智能*
 
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); border-radius: 15px; padding: 25px; margin: 20px 0; border: 2px solid #00d9ff; box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);">
 
-Modern documents increasingly contain diverse multimodal content—text, images, tables, equations, charts, and multimedia—that traditional text-focused RAG systems cannot effectively process. **RAG-Anything** addresses this challenge as a comprehensive **All-in-One Multimodal Document Processing RAG system** built on [LightRAG](https://github.com/HKUDS/LightRAG).
+现代文档日益包含多样化的多模态内容——文本、图像、表格、公式、图表和多媒体——传统的文本RAG系统无法有效处理这些内容。**RAG-in-a-Box** 作为基于 [LightRAG](https://github.com/HKUDS/LightRAG) 构建的综合性**一体化多模态文档处理RAG系统**，解决了这一挑战。
 
-As a unified solution, RAG-Anything **eliminates the need for multiple specialized tools**. It provides **seamless processing and querying across all content modalities** within a single integrated framework. Unlike conventional RAG approaches that struggle with non-textual elements, our all-in-one system delivers **comprehensive multimodal retrieval capabilities**.
+作为统一解决方案，RAG-in-a-Box **消除了对多个专业工具的需求**。它在单一集成框架内提供**跨所有内容模态的无缝处理和查询**。与难以处理非文本元素的传统RAG方法不同，我们的一体化系统提供**全面的多模态检索能力**。
 
-Users can query documents containing **interleaved text**, **visual diagrams**, **structured tables**, and **mathematical formulations** through **one cohesive interface**. This consolidated approach makes RAG-Anything particularly valuable for academic research, technical documentation, financial reports, and enterprise knowledge management where rich, mixed-content documents demand a **unified processing framework**.
+用户可以通过**一个统一界面**查询包含**交错文本**、**视觉图表**、**结构化表格**和**数学公式**的文档。这种整合方法使RAG-in-a-Box在学术研究、技术文档、财务报告和企业知识管理等领域尤为宝贵。
 
-<img src="assets/rag_anything_framework.png" alt="RAG-Anything" />
+<img src="assets/rag_anything_framework.png" alt="RAG-in-a-Box 架构图" />
 
 </div>
 
-### 🎯 Key Features
+### 🎯 核心特性
 
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 15px; padding: 25px; margin: 20px 0;">
 
-- **🔄 End-to-End Multimodal Pipeline** - Complete workflow from document ingestion and parsing to intelligent multimodal query answering
-- **📄 Universal Document Support** - Seamless processing of PDFs, Office documents, images, and diverse file formats
-- **🧠 Specialized Content Analysis** - Dedicated processors for images, tables, mathematical equations, and heterogeneous content types
-- **🔗 Multimodal Knowledge Graph** - Automatic entity extraction and cross-modal relationship discovery for enhanced understanding
-- **⚡ Adaptive Processing Modes** - Flexible MinerU-based parsing or direct multimodal content injection workflows
-- **📋 Direct Content List Insertion** - Bypass document parsing by directly inserting pre-parsed content lists from external sources
-- **🎯 Hybrid Intelligent Retrieval** - Advanced search capabilities spanning textual and multimodal content with contextual understanding
+- **🔄 端到端多模态处理流水线** - 提供从文档解析到多模态查询响应的完整处理链路
+- **📄 多格式文档支持** - 支持PDF、Office文档、图像等主流文档格式的统一处理
+- **🧠 多模态内容分析引擎** - 针对图像、表格、公式和通用文本内容部署专门的处理器
+- **🔗 基于知识图谱索引** - 实现自动化实体提取和关系构建，建立跨模态的语义连接网络
+- **⚡ 灵活的处理架构** - 支持基于MinerU的智能解析模式和直接多模态内容插入模式
+- **📋 直接内容列表插入** - 跳过文档解析，直接插入来自外部源的预解析内容列表
+- **🎯 跨模态检索机制** - 实现跨文本和多模态内容的智能检索
+- **🖥️ 可视化Web界面** - 提供React前端，支持文档上传、查询和知识图谱可视化
+
 
 </div>
 
 ---
 
-## 🏗️ Algorithm & Architecture
+## 🏗️ 算法原理与架构
 
 <div style="background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%); border-radius: 15px; padding: 25px; margin: 20px 0; border-left: 5px solid #00d9ff;">
 
-### Core Algorithm
+### 核心算法
 
-**RAG-Anything** implements an effective **multi-stage multimodal pipeline** that fundamentally extends traditional RAG architectures to seamlessly handle diverse content modalities through intelligent orchestration and cross-modal understanding.
+**RAG-in-a-Box** 采用灵活的分层架构设计，实现多阶段多模态处理流水线，将传统RAG系统扩展为支持异构内容类型的综合处理平台。
 
 </div>
 
@@ -127,200 +82,255 @@ Users can query documents containing **interleaved text**, **visual diagrams**, 
     <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 20px;">
       <div style="text-align: center;">
         <div style="font-size: 24px; margin-bottom: 10px;">📄</div>
-        <div style="font-size: 14px; color: #00d9ff;">Document Parsing</div>
+        <div style="font-size: 14px; color: #00d9ff;">文档解析</div>
       </div>
       <div style="font-size: 20px; color: #00d9ff;">→</div>
       <div style="text-align: center;">
         <div style="font-size: 24px; margin-bottom: 10px;">🧠</div>
-        <div style="font-size: 14px; color: #00d9ff;">Content Analysis</div>
+        <div style="font-size: 14px; color: #00d9ff;">内容分析</div>
       </div>
       <div style="font-size: 20px; color: #00d9ff;">→</div>
       <div style="text-align: center;">
         <div style="font-size: 24px; margin-bottom: 10px;">🔍</div>
-        <div style="font-size: 14px; color: #00d9ff;">Knowledge Graph</div>
+        <div style="font-size: 14px; color: #00d9ff;">知识图谱</div>
       </div>
       <div style="font-size: 20px; color: #00d9ff;">→</div>
       <div style="text-align: center;">
         <div style="font-size: 24px; margin-bottom: 10px;">🎯</div>
-        <div style="font-size: 14px; color: #00d9ff;">Intelligent Retrieval</div>
+        <div style="font-size: 14px; color: #00d9ff;">智能检索</div>
       </div>
     </div>
   </div>
 </div>
 
-### 1. Document Parsing Stage
+### 1. 文档解析阶段
 
 <div style="background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #4ecdc4;">
 
-The system provides high-fidelity document extraction through adaptive content decomposition. It intelligently segments heterogeneous elements while preserving contextual relationships. Universal format compatibility is achieved via specialized optimized parsers.
+该系统构建了高精度文档解析平台，通过结构化提取引擎实现多模态元素的完整识别与提取。系统采用自适应内容分解机制，智能分离文档中的文本、图像、表格、公式等异构内容，并保持其语义关联性。
 
-**Key Components:**
+**核心组件：**
 
-- **⚙️ MinerU Integration**: Leverages [MinerU](https://github.com/opendatalab/MinerU) for high-fidelity document structure extraction and semantic preservation across complex layouts.
-
-- **🧩 Adaptive Content Decomposition**: Automatically segments documents into coherent text blocks, visual elements, structured tables, mathematical equations, and specialized content types while preserving contextual relationships.
-
-- **📁 Universal Format Support**: Provides comprehensive handling of PDFs, Office documents (DOC/DOCX/PPT/PPTX/XLS/XLSX), images, and emerging formats through specialized parsers with format-specific optimization.
+- **⚙️ 结构化提取引擎**：集成 [MinerU](https://github.com/opendatalab/MinerU) 文档解析框架，实现精确的文档结构识别与内容提取
+- **🧩 自适应内容分解机制**：自动识别并提取文档中的文本块、图像、表格、公式等异构元素
+- **📁 多格式兼容处理**：支持PDF、Office文档系列、图像等主流格式的统一处理
 
 </div>
 
-### 2. Multi-Modal Content Understanding & Processing
+### 2. 多模态内容理解与处理
 
 <div style="background: linear-gradient(90deg, #16213e 0%, #0f3460 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #ff6b6b;">
 
-The system automatically categorizes and routes content through optimized channels. It uses concurrent pipelines for parallel text and multimodal processing. Document hierarchy and relationships are preserved during transformation.
+该多模态内容处理系统通过自主分类路由机制实现异构内容的智能识别与优化分发。系统采用并发多流水线架构，确保文本和多模态内容的高效并行处理。
 
-**Key Components:**
+**核心组件：**
 
-- **🎯 Autonomous Content Categorization and Routing**: Automatically identify, categorize, and route different content types through optimized execution channels.
-
-- **⚡ Concurrent Multi-Pipeline Architecture**: Implements concurrent execution of textual and multimodal content through dedicated processing pipelines. This approach maximizes throughput efficiency while preserving content integrity.
-
-- **🏗️ Document Hierarchy Extraction**: Extracts and preserves original document hierarchy and inter-element relationships during content transformation.
+- **🎯 自主内容分类与路由**：自动识别、分类并将不同内容类型路由至优化的执行通道
+- **⚡ 并发多流水线架构**：通过专用处理流水线实现文本和多模态内容的并发执行
+- **🏗️ 文档层次结构提取**：在内容转换过程中提取并保持原始文档的层次结构
 
 </div>
 
-### 3. Multimodal Analysis Engine
+### 3. 多模态分析引擎
 
 <div style="background: linear-gradient(90deg, #0f3460 0%, #1a1a2e 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #00d9ff;">
 
-The system deploys modality-aware processing units for heterogeneous data modalities:
+系统部署了面向异构数据模态的模态感知处理单元：
 
-**Specialized Analyzers:**
+**专用分析器：**
 
-- **🔍 Visual Content Analyzer**:
-  - Integrate vision model for image analysis.
-  - Generates context-aware descriptive captions based on visual semantics.
-  - Extracts spatial relationships and hierarchical structures between visual elements.
-
-- **📊 Structured Data Interpreter**:
-  - Performs systematic interpretation of tabular and structured data formats.
-  - Implements statistical pattern recognition algorithms for data trend analysis.
-  - Identifies semantic relationships and dependencies across multiple tabular datasets.
-
-- **📐 Mathematical Expression Parser**:
-  - Parses complex mathematical expressions and formulas with high accuracy.
-  - Provides native LaTeX format support for seamless integration with academic workflows.
-  - Establishes conceptual mappings between mathematical equations and domain-specific knowledge bases.
-
-- **🔧 Extensible Modality Handler**:
-  - Provides configurable processing framework for custom and emerging content types.
-  - Enables dynamic integration of new modality processors through plugin architecture.
-  - Supports runtime configuration of processing pipelines for specialized use cases.
+- **🔍 视觉内容分析器**：集成视觉模型进行图像分析，生成上下文感知的描述性标题
+- **📊 结构化数据解释器**：对表格和结构化数据格式进行系统性解释，识别数据趋势
+- **📐 数学表达式解析器**：高精度解析复杂数学表达式，提供原生LaTeX格式支持
+- **🔧 可扩展模态处理器**：为自定义和新兴内容类型提供可配置的处理框架
 
 </div>
 
-### 4. Multimodal Knowledge Graph Index
+### 4. 多模态知识图谱索引
 
 <div style="background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #4ecdc4;">
 
-The multi-modal knowledge graph construction module transforms document content into structured semantic representations. It extracts multimodal entities, establishes cross-modal relationships, and preserves hierarchical organization. The system applies weighted relevance scoring for optimized knowledge retrieval.
+多模态知识图谱构建模块将文档内容转换为结构化语义表示。系统提取多模态实体，建立跨模态关系，并保持层次化组织结构。
 
-**Core Functions:**
+**核心功能：**
 
-- **🔍 Multi-Modal Entity Extraction**: Transforms significant multimodal elements into structured knowledge graph entities. The process includes semantic annotations and metadata preservation.
-
-- **🔗 Cross-Modal Relationship Mapping**: Establishes semantic connections and dependencies between textual entities and multimodal components. This is achieved through automated relationship inference algorithms.
-
-- **🏗️ Hierarchical Structure Preservation**: Maintains original document organization through "belongs_to" relationship chains. These chains preserve logical content hierarchy and sectional dependencies.
-
-- **⚖️ Weighted Relationship Scoring**: Assigns quantitative relevance scores to relationship types. Scoring is based on semantic proximity and contextual significance within the document structure.
+- **🔍 多模态实体提取**：将重要的多模态元素转换为结构化知识图谱实体
+- **🔗 跨模态关系映射**：在文本实体和多模态组件之间建立语义连接和依赖关系
+- **🏗️ 层次结构保持**：通过"归属于"关系链维护原始文档组织结构
+- **⚖️ 加权关系评分**：为关系类型分配定量相关性分数
 
 </div>
 
-### 5. Modality-Aware Retrieval
+### 5. 模态感知检索
 
 <div style="background: linear-gradient(90deg, #16213e 0%, #0f3460 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #ff6b6b;">
 
-The hybrid retrieval system combines vector similarity search with graph traversal algorithms for comprehensive content retrieval. It implements modality-aware ranking mechanisms and maintains relational coherence between retrieved elements to ensure contextually integrated information delivery.
+混合检索系统结合向量相似性搜索与图遍历算法，实现全面的内容检索。
 
-**Retrieval Mechanisms:**
+**检索机制：**
 
-- **🔀 Vector-Graph Fusion**: Integrates vector similarity search with graph traversal algorithms. This approach leverages both semantic embeddings and structural relationships for comprehensive content retrieval.
-
-- **📊 Modality-Aware Ranking**: Implements adaptive scoring mechanisms that weight retrieval results based on content type relevance. The system adjusts rankings according to query-specific modality preferences.
-
-- **🔗 Relational Coherence Maintenance**: Maintains semantic and structural relationships between retrieved elements. This ensures coherent information delivery and contextual integrity.
+- **🔀 向量-图谱融合**：集成向量相似性搜索与图遍历算法，同时利用语义嵌入和结构关系
+- **📊 模态感知排序**：实现基于内容类型相关性的自适应评分机制
+- **🔗 关系一致性维护**：维护检索元素间的语义和结构关系
 
 </div>
 
 ---
 
-## 🚀 Quick Start
+## 🖥️ 前端界面
 
-*Initialize Your AI Journey*
+本项目提供了完整的Web前端，包含以下四个核心页面：
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+### 1. 文档上传页面 (`/`)
+
+<div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #0891B2;">
+
+- 支持**拖拽上传**或点击选择文件
+- 实时显示上传和处理进度（WebSocket推送）
+- 处理完成后可直接跳转到查询页面或文档库
+- 支持的文件格式：PDF、DOC/DOCX、PPT/PPTX、XLS/XLSX、JPG/PNG/GIF/WebP、TXT/MD
+- 最大文件大小：100MB
+
 </div>
 
-### Installation
+### 2. 文档库页面 (`/documents`)
 
-#### Option 1: Install from PyPI (Recommended)
+<div style="background: linear-gradient(135deg, #16213e 0%, #0f3460 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #3B82F6;">
+
+- 查看所有已上传的文档列表，显示文件图标和类型
+- 按状态筛选：等待中(QUEUED)、处理中(PROCESSING)、已完成(READY)、失败(FAILED)
+- 显示文档处理状态、上传时间和文件大小
+- 支持删除不需要的文档
+
+</div>
+
+### 3. 智能查询页面 (`/query`)
+
+<div style="background: linear-gradient(90deg, #0f3460 0%, #1a1a2e 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #10B981;">
+
+- **五种查询模式**：
+  - `LOCAL` - 本地上下文检索，适合具体细节查询
+  - `GLOBAL` - 全局知识检索，适合宏观概览查询
+  - `HYBRID` - 混合检索，结合本地和全局
+  - `NAIVE` - 纯向量搜索
+  - `MIX` - 综合所有模式，获取最全面结果
+- 支持**多模态查询**：可附加表格数据或LaTeX数学公式
+- 查询结果以Markdown格式渲染展示
+- 保留最近10条查询历史记录
+
+</div>
+
+### 4. 知识图谱页面 (`/graph`)
+
+<div style="background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%); border-radius: 10px; padding: 20px; margin: 15px 0; border-left: 4px solid #8B5CF6;">
+
+- 使用Canvas力导向图可视化知识图谱
+- 不同实体类型使用不同颜色标识
+- 支持节点搜索和筛选
+- 点击节点查看详细属性信息
+- 可调节显示节点数量（默认100个）
+
+</div>
+
+---
+
+## 🚀 快速开始
+
+### 环境要求
+
+- Python 3.10+
+- Node.js 18+
+- npm 或 yarn
+
+### 1. 克隆项目
 
 ```bash
-# Basic installation
-pip install raganything
-
-# With optional dependencies for extended format support:
-pip install 'raganything[all]'              # All optional features
-pip install 'raganything[image]'            # Image format conversion (BMP, TIFF, GIF, WebP)
-pip install 'raganything[text]'             # Text file processing (TXT, MD)
-pip install 'raganything[image,text]'       # Multiple features
+git clone <your-repo-url>
+cd RAG-in-a-Box
 ```
 
-#### Option 2: Install from Source
+### 2. 配置环境变量
+
+复制 `.env.example` 为 `.env`，并填入你的API配置：
+
 ```bash
-# Install uv (if not already installed)
-curl -LsSf https://astral.sh/uv/install.sh | sh
+cp .env.example .env
+```
 
-# Clone and setup the project with uv
-git clone https://github.com/HKUDS/RAG-Anything.git
-cd RAG-Anything
+编辑 `.env` 文件：
 
-# Install the package and dependencies in a virtual environment
+```bash
+# 服务器配置
+HOST=0.0.0.0
+PORT=9621
+
+# LLM 配置
+LLM_BINDING=openai
+LLM_MODEL=gpt-4o-mini
+VISION_MODEL=gpt-4o
+LLM_BINDING_HOST=https://api.openai.com/v1
+LLM_BINDING_API_KEY=your-api-key-here
+
+# Embedding 配置
+EMBEDDING_BINDING=openai
+EMBEDDING_MODEL=text-embedding-3-small
+EMBEDDING_DIM=1536
+EMBEDDING_BINDING_API_KEY=your-api-key-here
+EMBEDDING_BINDING_HOST=https://api.openai.com/v1
+```
+
+### 3. 安装后端依赖
+
+```bash
+# 方式一：使用 pip
+pip install -e .
+pip install -e '.[all]'
+
+# 方式二：使用 uv（推荐）
 uv sync
-
-# If you encounter network timeouts (especially for opencv packages):
-# UV_HTTP_TIMEOUT=120 uv sync
-
-# Run commands directly with uv (recommended approach)
-uv run python examples/raganything_example.py --help
-
-# Install with optional dependencies
-uv sync --extra image --extra text  # Specific extras
-uv sync --all-extras                 # All optional features
 ```
 
-#### Optional Dependencies
+> **⚠️ Office文档处理**：需要额外安装 [LibreOffice](https://www.libreoffice.org/download/download/)
+> - **Windows**：从官网下载安装包
+> - **macOS**：`brew install --cask libreoffice`
+> - **Ubuntu/Debian**：`sudo apt-get install libreoffice`
 
-- **`[image]`** - Enables processing of BMP, TIFF, GIF, WebP image formats (requires Pillow)
-- **`[text]`** - Enables processing of TXT and MD files (requires ReportLab)
-- **`[all]`** - Includes all Python optional dependencies
-
-> **⚠️ Office Document Processing Requirements:**
-> - Office documents (.doc, .docx, .ppt, .pptx, .xls, .xlsx) require **LibreOffice** installation
-> - Download from [LibreOffice official website](https://www.libreoffice.org/download/download/)
-> - **Windows**: Download installer from official website
-> - **macOS**: `brew install --cask libreoffice`
-> - **Ubuntu/Debian**: `sudo apt-get install libreoffice`
-> - **CentOS/RHEL**: `sudo yum install libreoffice`
-
-**Check MinerU installation:**
+### 4. 安装前端依赖
 
 ```bash
-# Verify installation
-mineru --version
-
-# Check if properly configured
-python -c "from raganything import RAGAnything; rag = RAGAnything(); print('✅ MinerU installed properly' if rag.check_parser_installation() else '❌ MinerU installation issue')"
+cd frontend
+npm install
 ```
 
-Models are downloaded automatically on first use. For manual download, refer to [MinerU Model Source Configuration](https://github.com/opendatalab/MinerU/blob/master/README.md#22-model-source-configuration).
+### 5. 启动服务
 
-### Usage Examples
+**启动后端（终端1）：**
 
-#### 1. End-to-End Document Processing
+```bash
+# 在项目根目录
+cd backend
+python -m uvicorn app.main:app --host 0.0.0.0 --port 9621 --reload
+```
+
+**启动前端（终端2）：**
+
+```bash
+# 在 frontend 目录
+cd frontend
+npm run dev
+```
+
+### 6. 访问应用
+
+打开浏览器访问：**http://localhost:5173**
+
+---
+
+## 📖 使用示例
+
+### Python API 使用
+
+#### 1. 端到端文档处理
 
 ```python
 import asyncio
@@ -330,95 +340,45 @@ from lightrag.llm.openai import openai_complete_if_cache, openai_embed
 from lightrag.utils import EmbeddingFunc
 
 async def main():
-    # Set up API configuration
     api_key = "your-api-key"
-    base_url = "your-base-url"  # Optional
+    base_url = "your-base-url"  # 可选
 
-    # Create RAGAnything configuration
     config = RAGAnythingConfig(
         working_dir="./rag_storage",
-        parser="mineru",  # Parser selection: mineru, docling, or paddleocr
-        parse_method="auto",  # Parse method: auto, ocr, or txt
+        parser="mineru",
+        parse_method="auto",
         enable_image_processing=True,
         enable_table_processing=True,
         enable_equation_processing=True,
     )
 
-    # Define LLM model function
     def llm_model_func(prompt, system_prompt=None, history_messages=[], **kwargs):
         return openai_complete_if_cache(
-            "gpt-4o-mini",
-            prompt,
+            "gpt-4o-mini", prompt,
             system_prompt=system_prompt,
             history_messages=history_messages,
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
+            api_key=api_key, base_url=base_url, **kwargs,
         )
 
-    # Define vision model function for image processing
-    def vision_model_func(
-        prompt, system_prompt=None, history_messages=[], image_data=None, messages=None, **kwargs
-    ):
-        # If messages format is provided (for multimodal VLM enhanced query), use it directly
+    def vision_model_func(prompt, system_prompt=None, history_messages=[], image_data=None, messages=None, **kwargs):
         if messages:
-            return openai_complete_if_cache(
-                "gpt-4o",
-                "",
-                system_prompt=None,
-                history_messages=[],
-                messages=messages,
-                api_key=api_key,
-                base_url=base_url,
-                **kwargs,
-            )
-        # Traditional single image format
+            return openai_complete_if_cache("gpt-4o", "", messages=messages, api_key=api_key, base_url=base_url, **kwargs)
         elif image_data:
-            return openai_complete_if_cache(
-                "gpt-4o",
-                "",
-                system_prompt=None,
-                history_messages=[],
-                messages=[
-                    {"role": "system", "content": system_prompt}
-                    if system_prompt
-                    else None,
-                    {
-                        "role": "user",
-                        "content": [
-                            {"type": "text", "text": prompt},
-                            {
-                                "type": "image_url",
-                                "image_url": {
-                                    "url": f"data:image/jpeg;base64,{image_data}"
-                                },
-                            },
-                        ],
-                    }
-                    if image_data
-                    else {"role": "user", "content": prompt},
-                ],
-                api_key=api_key,
-                base_url=base_url,
-                **kwargs,
-            )
-        # Pure text format
+            return openai_complete_if_cache("gpt-4o", "", messages=[
+                {"role": "system", "content": system_prompt} if system_prompt else None,
+                {"role": "user", "content": [
+                    {"type": "text", "text": prompt},
+                    {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{image_data}"}}
+                ]} if image_data else {"role": "user", "content": prompt},
+            ], api_key=api_key, base_url=base_url, **kwargs)
         else:
             return llm_model_func(prompt, system_prompt, history_messages, **kwargs)
 
-    # Define embedding function
     embedding_func = EmbeddingFunc(
-        embedding_dim=3072,
-        max_token_size=8192,
-        func=partial(
-            openai_embed.func,
-            model="text-embedding-3-large",
-            api_key=api_key,
-            base_url=base_url,
-        ),
+        embedding_dim=1536, max_token_size=8192,
+        func=partial(openai_embed.func, model="text-embedding-3-small", api_key=api_key, base_url=base_url),
     )
 
-    # Initialize RAGAnything
     rag = RAGAnything(
         config=config,
         llm_model_func=llm_model_func,
@@ -426,786 +386,183 @@ async def main():
         embedding_func=embedding_func,
     )
 
-    # Process a document
+    # 处理文档
     await rag.process_document_complete(
-        file_path="path/to/your/document.pdf",
+        file_path="path/to/document.pdf",
         output_dir="./output",
         parse_method="auto"
     )
 
-    # Query the processed content
-    # Pure text query - for basic knowledge base search
-    text_result = await rag.aquery(
-        "What are the main findings shown in the figures and tables?",
-        mode="hybrid"
-    )
-    print("Text query result:", text_result)
-
-    # Multimodal query with specific multimodal content
-    multimodal_result = await rag.aquery_with_multimodal(
-    "Explain this formula and its relevance to the document content",
-    multimodal_content=[{
-        "type": "equation",
-        "latex": "P(d|q) = \\frac{P(q|d) \\cdot P(d)}{P(q)}",
-        "equation_caption": "Document relevance probability"
-    }],
-    mode="hybrid"
-)
-    print("Multimodal query result:", multimodal_result)
+    # 查询
+    result = await rag.aquery("文档的主要内容是什么？", mode="hybrid")
+    print("查询结果:", result)
 
 if __name__ == "__main__":
     asyncio.run(main())
 ```
 
-#### 2. Direct Multimodal Content Processing
+#### 2. 多模态查询
 
 ```python
-import asyncio
-from functools import partial
-from lightrag import LightRAG
-from lightrag.llm.openai import openai_complete_if_cache, openai_embed
-from lightrag.utils import EmbeddingFunc
-from raganything.modalprocessors import ImageModalProcessor, TableModalProcessor
-
-async def process_multimodal_content():
-    # Set up API configuration
-    api_key = "your-api-key"
-    base_url = "your-base-url"  # Optional
-
-    # Initialize LightRAG
-    rag = LightRAG(
-        working_dir="./rag_storage",
-        llm_model_func=lambda prompt, system_prompt=None, history_messages=[], **kwargs: openai_complete_if_cache(
-            "gpt-4o-mini",
-            prompt,
-            system_prompt=system_prompt,
-            history_messages=history_messages,
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
-        ),
-        embedding_func=EmbeddingFunc(
-            embedding_dim=3072,
-            max_token_size=8192,
-            func=partial(
-                openai_embed.func,
-                model="text-embedding-3-large",
-                api_key=api_key,
-                base_url=base_url,
-            ),
-        )
-    )
-    await rag.initialize_storages()
-
-    # Process an image
-    image_processor = ImageModalProcessor(
-        lightrag=rag,
-        modal_caption_func=lambda prompt, system_prompt=None, history_messages=[], image_data=None, **kwargs: openai_complete_if_cache(
-            "gpt-4o",
-            "",
-            system_prompt=None,
-            history_messages=[],
-            messages=[
-                {"role": "system", "content": system_prompt} if system_prompt else None,
-                {"role": "user", "content": [
-                    {"type": "text", "text": prompt},
-                    {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{image_data}"}}
-                ]} if image_data else {"role": "user", "content": prompt}
-            ],
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
-        ) if image_data else openai_complete_if_cache(
-            "gpt-4o-mini",
-            prompt,
-            system_prompt=system_prompt,
-            history_messages=history_messages,
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
-        )
-    )
-
-    image_content = {
-        "img_path": "path/to/image.jpg",
-        "image_caption": ["Figure 1: Experimental results"],
-        "image_footnote": ["Data collected in 2024"]
-    }
-
-    description, entity_info = await image_processor.process_multimodal_content(
-        modal_content=image_content,
-        content_type="image",
-        file_path="research_paper.pdf",
-        entity_name="Experimental Results Figure"
-    )
-
-    # Process a table
-    table_processor = TableModalProcessor(
-        lightrag=rag,
-        modal_caption_func=lambda prompt, system_prompt=None, history_messages=[], **kwargs: openai_complete_if_cache(
-            "gpt-4o-mini",
-            prompt,
-            system_prompt=system_prompt,
-            history_messages=history_messages,
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
-        )
-    )
-
-    table_content = {
-        "table_body": """
-        | Method | Accuracy | F1-Score |
-        |--------|----------|----------|
-        | RAGAnything | 95.2% | 0.94 |
-        | Baseline | 87.3% | 0.85 |
-        """,
-        "table_caption": ["Performance Comparison"],
-        "table_footnote": ["Results on test dataset"]
-    }
-
-    description, entity_info = await table_processor.process_multimodal_content(
-        modal_content=table_content,
-        content_type="table",
-        file_path="research_paper.pdf",
-        entity_name="Performance Results Table"
-    )
-
-if __name__ == "__main__":
-    asyncio.run(process_multimodal_content())
-```
-
-#### 3. Batch Processing
-
-```python
-# Process multiple documents
-await rag.process_folder_complete(
-    folder_path="./documents",
-    output_dir="./output",
-    file_extensions=[".pdf", ".docx", ".pptx"],
-    recursive=True,
-    max_workers=4
-)
-```
-
-#### 4. Custom Modal Processors
-
-```python
-from raganything.modalprocessors import GenericModalProcessor
-
-class CustomModalProcessor(GenericModalProcessor):
-    async def process_multimodal_content(self, modal_content, content_type, file_path, entity_name):
-        # Your custom processing logic
-        enhanced_description = await self.analyze_custom_content(modal_content)
-        entity_info = self.create_custom_entity(enhanced_description, entity_name)
-        return await self._create_entity_and_chunk(enhanced_description, entity_info, file_path)
-```
-
-#### 5. Query Options
-
-RAG-Anything provides three types of query methods:
-
-**Pure Text Queries** - Direct knowledge base search using LightRAG:
-```python
-# Different query modes for text queries
-text_result_hybrid = await rag.aquery("Your question", mode="hybrid")
-text_result_local = await rag.aquery("Your question", mode="local")
-text_result_global = await rag.aquery("Your question", mode="global")
-text_result_naive = await rag.aquery("Your question", mode="naive")
-
-# Synchronous version
-sync_text_result = rag.query("Your question", mode="hybrid")
-```
-
-**VLM Enhanced Queries** - Automatically analyze images in retrieved context using VLM:
-```python
-# VLM enhanced query (automatically enabled when vision_model_func is provided)
-vlm_result = await rag.aquery(
-    "Analyze the charts and figures in the document",
-    mode="hybrid"
-    # vlm_enhanced=True is automatically set when vision_model_func is available
-)
-
-# Manually control VLM enhancement
-vlm_enabled = await rag.aquery(
-    "What do the images show in this document?",
-    mode="hybrid",
-    vlm_enhanced=True  # Force enable VLM enhancement
-)
-
-vlm_disabled = await rag.aquery(
-    "What do the images show in this document?",
-    mode="hybrid",
-    vlm_enhanced=False  # Force disable VLM enhancement
-)
-
-# When documents contain images, VLM can see and analyze them directly
-# The system will automatically:
-# 1. Retrieve relevant context containing image paths
-# 2. Load and encode images as base64
-# 3. Send both text context and images to VLM for comprehensive analysis
-```
-
-**Multimodal Queries** - Enhanced queries with specific multimodal content analysis:
-```python
-# Query with table data
+# 包含表格数据的查询
 table_result = await rag.aquery_with_multimodal(
-    "Compare these performance metrics with the document content",
+    "比较这些性能指标与文档内容",
     multimodal_content=[{
         "type": "table",
-        "table_data": """Method,Accuracy,Speed
+        "table_data": """方法,准确率,速度
                         RAGAnything,95.2%,120ms
-                        Traditional,87.3%,180ms""",
-        "table_caption": "Performance comparison"
+                        传统方法,87.3%,180ms""",
+        "table_caption": "性能对比"
     }],
     mode="hybrid"
 )
 
-# Query with equation content
+# 包含公式内容的查询
 equation_result = await rag.aquery_with_multimodal(
-    "Explain this formula and its relevance to the document content",
+    "解释这个公式及其与文档内容的相关性",
     multimodal_content=[{
         "type": "equation",
         "latex": "P(d|q) = \\frac{P(q|d) \\cdot P(d)}{P(q)}",
-        "equation_caption": "Document relevance probability"
+        "equation_caption": "文档相关性概率"
     }],
     mode="hybrid"
 )
 ```
 
-#### 6. Loading Existing LightRAG Instance
+#### 3. 直接插入内容列表
 
 ```python
-import asyncio
-from functools import partial
-from raganything import RAGAnything, RAGAnythingConfig
-from lightrag import LightRAG
-from lightrag.llm.openai import openai_complete_if_cache, openai_embed
-from lightrag.kg.shared_storage import initialize_pipeline_status
-from lightrag.utils import EmbeddingFunc
-import os
-
-async def load_existing_lightrag():
-    # Set up API configuration
-    api_key = "your-api-key"
-    base_url = "your-base-url"  # Optional
-
-    # First, create or load existing LightRAG instance
-    lightrag_working_dir = "./existing_lightrag_storage"
-
-    # Check if previous LightRAG instance exists
-    if os.path.exists(lightrag_working_dir) and os.listdir(lightrag_working_dir):
-        print("✅ Found existing LightRAG instance, loading...")
-    else:
-        print("❌ No existing LightRAG instance found, will create new one")
-
-    # Create/load LightRAG instance with your configuration
-    lightrag_instance = LightRAG(
-        working_dir=lightrag_working_dir,
-        llm_model_func=lambda prompt, system_prompt=None, history_messages=[], **kwargs: openai_complete_if_cache(
-            "gpt-4o-mini",
-            prompt,
-            system_prompt=system_prompt,
-            history_messages=history_messages,
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
-        ),
-        embedding_func=EmbeddingFunc(
-            embedding_dim=3072,
-            max_token_size=8192,
-            func=partial(
-                openai_embed.func,
-                model="text-embedding-3-large",
-                api_key=api_key,
-                base_url=base_url,
-            ),
-        )
-    )
-
-    # Initialize storage (this will load existing data if available)
-    await lightrag_instance.initialize_storages()
-    await initialize_pipeline_status()
-
-    # Define vision model function for image processing
-    def vision_model_func(
-        prompt, system_prompt=None, history_messages=[], image_data=None, messages=None, **kwargs
-    ):
-        # If messages format is provided (for multimodal VLM enhanced query), use it directly
-        if messages:
-            return openai_complete_if_cache(
-                "gpt-4o",
-                "",
-                system_prompt=None,
-                history_messages=[],
-                messages=messages,
-                api_key=api_key,
-                base_url=base_url,
-                **kwargs,
-            )
-        # Traditional single image format
-        elif image_data:
-            return openai_complete_if_cache(
-                "gpt-4o",
-                "",
-                system_prompt=None,
-                history_messages=[],
-                messages=[
-                    {"role": "system", "content": system_prompt}
-                    if system_prompt
-                    else None,
-                    {
-                        "role": "user",
-                        "content": [
-                            {"type": "text", "text": prompt},
-                            {
-                                "type": "image_url",
-                                "image_url": {
-                                    "url": f"data:image/jpeg;base64,{image_data}"
-                                },
-                            },
-                        ],
-                    }
-                    if image_data
-                    else {"role": "user", "content": prompt},
-                ],
-                api_key=api_key,
-                base_url=base_url,
-                **kwargs,
-            )
-        # Pure text format
-        else:
-            return lightrag_instance.llm_model_func(prompt, system_prompt, history_messages, **kwargs)
-
-    # Now use existing LightRAG instance to initialize RAGAnything
-    rag = RAGAnything(
-        lightrag=lightrag_instance,  # Pass existing LightRAG instance
-        vision_model_func=vision_model_func,
-        # Note: working_dir, llm_model_func, embedding_func, etc. are inherited from lightrag_instance
-    )
-
-    # Query existing knowledge base
-    result = await rag.aquery(
-        "What data has been processed in this LightRAG instance?",
-        mode="hybrid"
-    )
-    print("Query result:", result)
-
-    # Add new multimodal document to existing LightRAG instance
-    await rag.process_document_complete(
-        file_path="path/to/new/multimodal_document.pdf",
-        output_dir="./output"
-    )
-
-if __name__ == "__main__":
-    asyncio.run(load_existing_lightrag())
-```
-
-#### 7. Direct Content List Insertion
-
-For scenarios where you already have a pre-parsed content list (e.g., from external parsers or previous processing), you can directly insert it into RAGAnything without document parsing:
-
-```python
-import asyncio
-from functools import partial
-from raganything import RAGAnything, RAGAnythingConfig
-from lightrag.llm.openai import openai_complete_if_cache, openai_embed
-from lightrag.utils import EmbeddingFunc
-
-async def insert_content_list_example():
-    # Set up API configuration
-    api_key = "your-api-key"
-    base_url = "your-base-url"  # Optional
-
-    # Create RAGAnything configuration
-    config = RAGAnythingConfig(
-        working_dir="./rag_storage",
-        enable_image_processing=True,
-        enable_table_processing=True,
-        enable_equation_processing=True,
-    )
-
-    # Define model functions
-    def llm_model_func(prompt, system_prompt=None, history_messages=[], **kwargs):
-        return openai_complete_if_cache(
-            "gpt-4o-mini",
-            prompt,
-            system_prompt=system_prompt,
-            history_messages=history_messages,
-            api_key=api_key,
-            base_url=base_url,
-            **kwargs,
-        )
-
-    def vision_model_func(prompt, system_prompt=None, history_messages=[], image_data=None, messages=None, **kwargs):
-        # If messages format is provided (for multimodal VLM enhanced query), use it directly
-        if messages:
-            return openai_complete_if_cache(
-                "gpt-4o",
-                "",
-                system_prompt=None,
-                history_messages=[],
-                messages=messages,
-                api_key=api_key,
-                base_url=base_url,
-                **kwargs,
-            )
-        # Traditional single image format
-        elif image_data:
-            return openai_complete_if_cache(
-                "gpt-4o",
-                "",
-                system_prompt=None,
-                history_messages=[],
-                messages=[
-                    {"role": "system", "content": system_prompt} if system_prompt else None,
-                    {
-                        "role": "user",
-                        "content": [
-                            {"type": "text", "text": prompt},
-                            {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{image_data}"}}
-                        ],
-                    } if image_data else {"role": "user", "content": prompt},
-                ],
-                api_key=api_key,
-                base_url=base_url,
-                **kwargs,
-            )
-        # Pure text format
-        else:
-            return llm_model_func(prompt, system_prompt, history_messages, **kwargs)
-
-    embedding_func = EmbeddingFunc(
-        embedding_dim=3072,
-        max_token_size=8192,
-        func=partial(
-            openai_embed.func,
-            model="text-embedding-3-large",
-            api_key=api_key,
-            base_url=base_url,
-        ),
-    )
-
-    # Initialize RAGAnything
-    rag = RAGAnything(
-        config=config,
-        llm_model_func=llm_model_func,
-        vision_model_func=vision_model_func,
-        embedding_func=embedding_func,
-    )
-
-    # Example: Pre-parsed content list from external source
-    content_list = [
-        {
-            "type": "text",
-            "text": "This is the introduction section of our research paper.",
-            "page_idx": 0  # Page number where this content appears
-        },
-        {
-            "type": "image",
-            "img_path": "/absolute/path/to/figure1.jpg",  # IMPORTANT: Use absolute path
-            "image_caption": ["Figure 1: System Architecture"],
-            "image_footnote": ["Source: Authors' original design"],
-            "page_idx": 1  # Page number where this image appears
-        },
-        {
-            "type": "table",
-            "table_body": "| Method | Accuracy | F1-Score |\n|--------|----------|----------|\n| Ours | 95.2% | 0.94 |\n| Baseline | 87.3% | 0.85 |",
-            "table_caption": ["Table 1: Performance Comparison"],
-            "table_footnote": ["Results on test dataset"],
-            "page_idx": 2  # Page number where this table appears
-        },
-        {
-            "type": "equation",
-            "latex": "P(d|q) = \\frac{P(q|d) \\cdot P(d)}{P(q)}",
-            "text": "Document relevance probability formula",
-            "page_idx": 3  # Page number where this equation appears
-        },
-        {
-            "type": "text",
-            "text": "In conclusion, our method demonstrates superior performance across all metrics.",
-            "page_idx": 4  # Page number where this content appears
-        }
-    ]
-
-    # Insert the content list directly
-    await rag.insert_content_list(
-        content_list=content_list,
-        file_path="research_paper.pdf",  # Reference file name for citation
-        split_by_character=None,         # Optional text splitting
-        split_by_character_only=False,   # Optional text splitting mode
-        doc_id=None,                     # Optional custom document ID (will be auto-generated if not provided)
-        display_stats=True               # Show content statistics
-    )
-
-    # Query the inserted content
-    result = await rag.aquery(
-        "What are the key findings and performance metrics mentioned in the research?",
-        mode="hybrid"
-    )
-    print("Query result:", result)
-
-    # You can also insert multiple content lists with different document IDs
-    another_content_list = [
-        {
-            "type": "text",
-            "text": "This is content from another document.",
-            "page_idx": 0  # Page number where this content appears
-        },
-        {
-            "type": "table",
-            "table_body": "| Feature | Value |\n|---------|-------|\n| Speed | Fast |\n| Accuracy | High |",
-            "table_caption": ["Feature Comparison"],
-            "page_idx": 1  # Page number where this table appears
-        }
-    ]
-
-    await rag.insert_content_list(
-        content_list=another_content_list,
-        file_path="another_document.pdf",
-        doc_id="custom-doc-id-123"  # Custom document ID
-    )
-
-if __name__ == "__main__":
-    asyncio.run(insert_content_list_example())
-```
-
-**Content List Format:**
-
-The `content_list` should follow the standard format with each item being a dictionary containing:
-
-- **Text content**: `{"type": "text", "text": "content text", "page_idx": 0}`
-- **Image content**: `{"type": "image", "img_path": "/absolute/path/to/image.jpg", "image_caption": ["caption"], "image_footnote": ["note"], "page_idx": 1}`
-- **Table content**: `{"type": "table", "table_body": "markdown table", "table_caption": ["caption"], "table_footnote": ["note"], "page_idx": 2}`
-- **Equation content**: `{"type": "equation", "latex": "LaTeX formula", "text": "description", "page_idx": 3}`
-- **Generic content**: `{"type": "custom_type", "content": "any content", "page_idx": 4}`
-
-**Important Notes:**
-- **`img_path`**: Must be an absolute path to the image file (e.g., `/home/user/images/chart.jpg` or `C:\Users\user\images\chart.jpg`)
-- **`page_idx`**: Represents the page number where the content appears in the original document (0-based indexing)
-- **Content ordering**: Items are processed in the order they appear in the list
-
-This method is particularly useful when:
-- You have content from external parsers (non-MinerU/Docling)
-- You want to process programmatically generated content
-- You need to insert content from multiple sources into a single knowledge base
-- You have cached parsing results that you want to reuse
-
----
-
-## 🛠️ Examples
-
-*Practical Implementation Demos*
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257455-13e3e01e-d6a6-45dc-bb92-3ab87b12dfc1.gif" width="300">
-</div>
-
-The `examples/` directory contains comprehensive usage examples:
-
-- **`raganything_example.py`**: End-to-end document processing with MinerU
-- **`modalprocessors_example.py`**: Direct multimodal content processing
-- **`office_document_test.py`**: Office document parsing test with MinerU (no API key required)
-- **`image_format_test.py`**: Image format parsing test with MinerU (no API key required)
-- **`text_format_test.py`**: Text format parsing test with MinerU (no API key required)
-
-**Run examples:**
-
-```bash
-# End-to-end processing with parser selection
-python examples/raganything_example.py path/to/document.pdf --api-key YOUR_API_KEY --parser mineru
-
-# Direct modal processing
-python examples/modalprocessors_example.py --api-key YOUR_API_KEY
-
-# Office document parsing test (MinerU only)
-python examples/office_document_test.py --file path/to/document.docx
-
-# Image format parsing test (MinerU only)
-python examples/image_format_test.py --file path/to/image.bmp
-
-# Text format parsing test (MinerU only)
-python examples/text_format_test.py --file path/to/document.md
-
-# Check LibreOffice installation
-python examples/office_document_test.py --check-libreoffice --file dummy
-
-# Check PIL/Pillow installation
-python examples/image_format_test.py --check-pillow --file dummy
-
-# Check ReportLab installation
-python examples/text_format_test.py --check-reportlab --file dummy
-```
-
----
-
-## 🔧 Configuration
-
-*System Optimization Parameters*
-
-### Environment Variables
-
-Create a `.env` file (refer to `.env.example`):
-
-```bash
-OPENAI_API_KEY=your_openai_api_key
-OPENAI_BASE_URL=your_base_url  # Optional
-OUTPUT_DIR=./output             # Default output directory for parsed documents
-PARSER=mineru                   # Parser selection: mineru, docling, or paddleocr
-PARSE_METHOD=auto              # Parse method: auto, ocr, or txt
-```
-
-**Note:** For backward compatibility, legacy environment variable names are still supported:
-- `MINERU_PARSE_METHOD` is deprecated, please use `PARSE_METHOD`
-
-> **Note**: API keys are only required for full RAG processing with LLM integration. The parsing test files (`office_document_test.py` and `image_format_test.py`) only test parser functionality and do not require API keys.
-
-### Troubleshooting and multimodal checklist
-
-- See **[docs/multimodal_rag_failure_modes.md](docs/multimodal_rag_failure_modes.md)** for a short checklist of common pipeline issues (OCR, tables, retrieval bias, debugging tips). Related: [#207](https://github.com/HKUDS/RAG-Anything/issues/207), [#213](https://github.com/HKUDS/RAG-Anything/issues/213).
-
-### Public media URLs (CDN / object storage)
-
-When ingestion runs on a server but your UI or another service needs **HTTPS** (or S3-style) links to figures, set:
-
-```bash
-# Base URL for assets (no trailing slash required)
-RAGANYTHING_PUBLIC_ASSET_BASE_URL=https://my-bucket.s3.us-east-1.amazonaws.com/prefix
-# Filesystem root that should be stripped from absolute paths under that tree
-RAGANYTHING_PUBLIC_ASSET_STRIP_PREFIX=/var/rag/output
-```
-
-After parsing, each non-empty `img_path`, `table_img_path`, or `equation_img_path` may gain a sibling field `*_public_url` while the original path stays on disk for local processing. See [#272](https://github.com/HKUDS/RAG-Anything/issues/272).
-
-> **Scope today**: this mapping runs in the MinerU parser path only. Other parsers (e.g. Docling) keep working but will not produce `*_public_url` fields until the helper is wired into their content_list post-processing as well. If only one of the two env vars is set, RAG-Anything logs a warning and skips URL attachment.
-
-### Parser Configuration
-
-RAGAnything now supports multiple parsers, each with specific advantages:
-
-#### MinerU Parser
-- Supports PDF, images, Office documents, and more formats
-- Powerful OCR and table extraction capabilities
-- GPU acceleration support
-
-#### Docling Parser
-- Optimized for Office documents and HTML files
-- Better document structure preservation
-- Native support for multiple Office formats
-
-#### PaddleOCR Parser
-- OCR-focused parser for images and PDFs
-- Produces text blocks compatible with existing `content_list` processing
-- Supports optional Office/TXT/MD parsing by converting to PDF first
-
-Install PaddleOCR parser extras:
-
-```bash
-pip install -e ".[paddleocr]"
-# or
-uv sync --extra paddleocr
-```
-
-> **Note**: PaddleOCR also requires `paddlepaddle` (CPU/GPU package varies by platform). Install it with the official guide: https://www.paddlepaddle.org.cn/install/quick
-
-### MinerU Configuration
-
-```bash
-# MinerU 2.0 uses command-line parameters instead of config files
-# Check available options:
-mineru --help
-
-# Common configurations:
-mineru -p input.pdf -o output_dir -m auto    # Automatic parsing mode
-mineru -p input.pdf -o output_dir -m ocr     # OCR-focused parsing
-mineru -p input.pdf -o output_dir -b pipeline --device cuda  # GPU acceleration
-```
-
-You can also configure parsing through RAGAnything parameters:
-
-```python
-# Basic parsing configuration with parser selection
-await rag.process_document_complete(
-    file_path="document.pdf",
-    output_dir="./output/",
-    parse_method="auto",          # or "ocr", "txt"
-    parser="mineru"               # Optional: "mineru", "docling", or "paddleocr"
-)
-
-# Advanced parsing configuration with special parameters
-await rag.process_document_complete(
-    file_path="document.pdf",
-    output_dir="./output/",
-    parse_method="auto",          # Parsing method: "auto", "ocr", "txt"
-    parser="mineru",              # Parser selection: "mineru", "docling", or "paddleocr"
-
-    # MinerU special parameters - all supported kwargs:
-    lang="ch",                   # Document language for OCR optimization (e.g., "ch", "en", "ja")
-    device="cuda:0",             # Inference device: "cpu", "cuda", "cuda:0", "npu", "mps"
-    start_page=0,                # Starting page number (0-based, for PDF)
-    end_page=10,                 # Ending page number (0-based, for PDF)
-    formula=True,                # Enable formula parsing
-    table=True,                  # Enable table parsing
-    backend="pipeline",          # Parsing backend: pipeline|hybrid-auto-engine|hybrid-http-client|vlm-auto-engine|vlm-http-client.
-    source="huggingface",        # Model source: "huggingface", "modelscope", "local"
-    # vlm_url="http://127.0.0.1:3000" # Service address when using backend=vlm-http-client
-
-    # Standard RAGAnything parameters
-    display_stats=True,          # Display content statistics
-    split_by_character=None,     # Optional character to split text by
-    doc_id=None                  # Optional document ID
+content_list = [
+    {"type": "text", "text": "这是研究论文的引言部分。", "page_idx": 0},
+    {"type": "image", "img_path": "/path/to/figure1.jpg", "image_caption": ["图1：系统架构"], "page_idx": 1},
+    {"type": "table", "table_body": "| 方法 | 准确率 |\n|------|--------|\n| 我们的方法 | 95.2% |", "table_caption": ["性能对比"], "page_idx": 2},
+    {"type": "equation", "latex": "E = mc^2", "text": "质能方程", "page_idx": 3},
+]
+
+await rag.insert_content_list(
+    content_list=content_list,
+    file_path="research_paper.pdf",
+    display_stats=True
 )
 ```
 
-> **Note**: MinerU 2.0 no longer uses the `magic-pdf.json` configuration file. All settings are now passed as command-line parameters or function arguments. RAG-Anything supports multiple document parsers, including MinerU, Docling, and PaddleOCR.
+#### 4. 查询模式说明
 
-### Processing Requirements
+```python
+# 不同查询模式
+result_hybrid = await rag.aquery("你的问题", mode="hybrid")   # 混合检索
+result_local = await rag.aquery("你的问题", mode="local")     # 本地上下文
+result_global = await rag.aquery("你的问题", mode="global")   # 全局知识
+result_naive = await rag.aquery("你的问题", mode="naive")     # 向量搜索
 
-Different content types require specific optional dependencies:
-
-- **Office Documents** (.doc, .docx, .ppt, .pptx, .xls, .xlsx): Install [LibreOffice](https://www.libreoffice.org/download/download/)
-- **Extended Image Formats** (.bmp, .tiff, .gif, .webp): Install with `pip install raganything[image]`
-- **Text Files** (.txt, .md): Install with `pip install raganything[text]`
-- **PaddleOCR Parser** (`parser="paddleocr"`): Install with `pip install raganything[paddleocr]`, then install `paddlepaddle` for your platform
-
-> **📋 Quick Install**: Use `pip install raganything[all]` to enable all format support (Python dependencies only - LibreOffice still needs separate installation)
-
----
-
-## 🧪 Supported Content Types
-
-### Document Formats
-
-- **PDFs** - Research papers, reports, presentations
-- **Office Documents** - DOC, DOCX, PPT, PPTX, XLS, XLSX
-- **Images** - JPG, PNG, BMP, TIFF, GIF, WebP
-- **Text Files** - TXT, MD
-
-### Multimodal Elements
-
-- **Images** - Photographs, diagrams, charts, screenshots
-- **Tables** - Data tables, comparison charts, statistical summaries
-- **Equations** - Mathematical formulas in LaTeX format
-- **Generic Content** - Custom content types via extensible processors
-
-*For installation of format-specific dependencies, see the [Configuration](#-configuration) section.*
+# VLM增强查询（自动分析检索到的图片）
+vlm_result = await rag.aquery("分析文档中的图表", mode="hybrid")
+```
 
 ---
 
-## 📖 Citation
+## 📁 项目结构
 
-*Academic Reference*
+```
+RAG-in-a-Box/
+├── backend/                    # 后端服务
+│   └── app/
+│       ├── core/
+│       │   └── config.py       # 配置模块
+│       ├── models/
+│       │   └── schemas.py      # 数据模型
+│       ├── routers/
+│       │   ├── documents.py    # 文档API
+│       │   ├── query.py        # 查询API
+│       │   └── graph.py        # 图谱API
+│       ├── services/
+│       │   └── rag_service.py  # RAG服务层
+│       └── main.py             # FastAPI入口
+├── frontend/                   # 前端应用 (React + Vite)
+│   ├── src/
+│   │   ├── components/
+│   │   │   └── Layout.tsx      # 布局组件
+│   │   ├── pages/
+│   │   │   ├── UploadPage.tsx      # 文档上传
+│   │   │   ├── DocumentsPage.tsx   # 文档库
+│   │   │   ├── QueryPage.tsx       # 智能查询
+│   │   │   └── GraphPage.tsx       # 知识图谱
+│   │   └── services/
+│   │       └── api.ts          # API服务
+│   └── package.json
+├── raganything/                # RAG核心库
+├── .env                        # 环境配置
+├── .env.example                # 环境配置示例
+└── README.md
+```
 
-<div align="center">
-  <div style="width: 60px; height: 60px; margin: 20px auto; position: relative;">
-    <div style="width: 100%; height: 100%; border: 2px solid #00d9ff; border-radius: 50%; position: relative;">
-      <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 24px; color: #00d9ff;">📖</div>
-    </div>
-    <div style="position: absolute; bottom: -5px; left: 50%; transform: translateX(-50%); width: 20px; height: 20px; background: white; border-right: 2px solid #00d9ff; border-bottom: 2px solid #00d9ff; transform: rotate(45deg);"></div>
-  </div>
-</div>
+---
 
-If you find RAG-Anything useful in your research, please cite our paper:
+## 🔧 API接口
+
+后端提供以下REST API：
+
+| 方法 | 路径 | 说明 |
+|------|------|------|
+| POST | `/api/documents/upload` | 上传文档 |
+| POST | `/api/documents/{file_id}/process` | 处理文档 |
+| GET | `/api/documents` | 获取文档列表（支持?status=筛选） |
+| DELETE | `/api/documents/{file_id}` | 删除文档 |
+| POST | `/api/query` | 文本查询 |
+| POST | `/api/query/multimodal` | 多模态查询 |
+| GET | `/api/graph?limit=100` | 获取知识图谱数据 |
+| WS | `/ws/progress/{file_id}` | WebSocket进度推送 |
+
+---
+
+## 🔧 配置详解
+
+### 解析器选择
+
+RAG-in-a-Box 支持多种解析器：
+
+| 解析器 | 特点 | 适用场景 |
+|--------|------|----------|
+| MinerU | OCR能力强，支持GPU加速 | PDF、图像、复杂文档 |
+| Docling | Office文档优化 | DOC/DOCX、PPT/PPTX |
+| PaddleOCR | 专注于OCR | 图像PDF、扫描件 |
+
+### 环境变量说明
+
+| 变量名 | 说明 | 默认值 |
+|--------|------|--------|
+| `HOST` | 服务监听地址 | `0.0.0.0` |
+| `PORT` | 服务端口 | `9621` |
+| `LLM_BINDING` | LLM提供商 | `openai` |
+| `LLM_MODEL` | LLM模型名 | `gpt-4o-mini` |
+| `VISION_MODEL` | 视觉模型名 | `gpt-4o` |
+| `EMBEDDING_MODEL` | 嵌入模型名 | `text-embedding-3-small` |
+| `EMBEDDING_DIM` | 嵌入维度 | `1536` |
+| `ENABLE_LLM_CACHE` | 启用LLM缓存 | `true` |
+
+---
+
+## 🧪 支持的内容类型
+
+### 文档格式
+
+- **PDF** - 研究论文、报告、演示文稿
+- **Office文档** - DOC、DOCX、PPT、PPTX、XLS、XLSX
+- **图像** - JPG、PNG、BMP、TIFF、GIF、WebP
+- **文本文件** - TXT、MD
+
+### 多模态元素
+
+- **图像** - 照片、图表、示意图、截图
+- **表格** - 数据表、对比图、统计摘要
+- **公式** - LaTeX格式的数学公式
+- **通用内容** - 通过可扩展处理器支持的自定义内容类型
+
+---
+
+## 📖 引用
+
+本项目基于以下研究：
 
 ```bibtex
 @misc{guo2025raganythingallinoneragframework,
@@ -1221,102 +578,32 @@ If you find RAG-Anything useful in your research, please cite our paper:
 
 ---
 
-## 🔗 Related Projects
+## 🔗 相关项目
 
-*Ecosystem & Extensions*
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/HKUDS/LightRAG">
-          <div style="width: 100px; height: 100px; background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(0, 217, 255, 0.05) 100%); border-radius: 15px; border: 1px solid rgba(0, 217, 255, 0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
-            <span style="font-size: 32px;">⚡</span>
-          </div>
-          <b>LightRAG</b><br>
-          <sub>Simple and Fast RAG</sub>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/HKUDS/VideoRAG">
-          <div style="width: 100px; height: 100px; background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(0, 217, 255, 0.05) 100%); border-radius: 15px; border: 1px solid rgba(0, 217, 255, 0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
-            <span style="font-size: 32px;">🎥</span>
-          </div>
-          <b>VideoRAG</b><br>
-          <sub>Extreme Long-Context Video RAG</sub>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/HKUDS/MiniRAG">
-          <div style="width: 100px; height: 100px; background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(0, 217, 255, 0.05) 100%); border-radius: 15px; border: 1px solid rgba(0, 217, 255, 0.2); display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
-            <span style="font-size: 32px;">✨</span>
-          </div>
-          <b>MiniRAG</b><br>
-          <sub>Extremely Simple RAG</sub>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+- [RAG-Anything](https://github.com/HKUDS/RAG-Anything) - 本项目基于的原始RAG框架
+- [LightRAG](https://github.com/HKUDS/LightRAG) - 轻量级RAG框架
+- [MinerU](https://github.com/opendatalab/MinerU) - 文档解析工具
+- [Docling](https://github.com/DS4SD/docling) - 文档解析器
 
 ---
 
-## ⭐ Star History
+## 🙏 致谢
 
-*Community Growth Trajectory*
+本项目基于 [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) 开发，感谢原作者 [Zirui Guo](https://github.com/gzr003) 等人的出色工作。在原项目基础上，本项目增加了：
 
-<div align="center">
-  <a href="https://star-history.com/#HKUDS/RAG-Anything&Date">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=HKUDS/RAG-Anything&type=Date&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=HKUDS/RAG-Anything&type=Date" />
-      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=HKUDS/RAG-Anything&type=Date" style="border-radius: 15px; box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);" />
-    </picture>
-  </a>
-</div>
+- 完整的 **React Web 前端界面**
+- **FastAPI 后端服务**，提供RESTful API
+- 简化的 **环境配置** 和部署流程
+- 更友好的 **用户交互体验**
 
 ---
-
-## 🤝 Contribution
-
-*Join the Innovation*
-
-<div align="center">
-  We thank all our contributors for their valuable contributions.
-</div>
-
-<div align="center">
-  <a href="https://github.com/HKUDS/RAG-Anything/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=HKUDS/RAG-Anything" style="border-radius: 15px; box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);" />
-  </a>
-</div>
-
----
-
-<div align="center" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 30px; margin: 30px 0;">
-  <div>
-    <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="500">
-  </div>
-  <div style="margin-top: 20px;">
-    <a href="https://github.com/HKUDS/RAG-Anything" style="text-decoration: none;">
-      <img src="https://img.shields.io/badge/⭐%20Star%20us%20on%20GitHub-1a1a2e?style=for-the-badge&logo=github&logoColor=white">
-    </a>
-    <a href="https://github.com/HKUDS/RAG-Anything/issues" style="text-decoration: none;">
-      <img src="https://img.shields.io/badge/🐛%20Report%20Issues-ff6b6b?style=for-the-badge&logo=github&logoColor=white">
-    </a>
-    <a href="https://github.com/HKUDS/RAG-Anything/discussions" style="text-decoration: none;">
-      <img src="https://img.shields.io/badge/💬%20Discussions-4ecdc4?style=for-the-badge&logo=github&logoColor=white">
-    </a>
-  </div>
-</div>
 
 <div align="center">
   <div style="width: 100%; max-width: 600px; margin: 20px auto; padding: 20px; background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(0, 217, 255, 0.05) 100%); border-radius: 15px; border: 1px solid rgba(0, 217, 255, 0.2);">
     <div style="display: flex; justify-content: center; align-items: center; gap: 15px;">
       <span style="font-size: 24px;">⭐</span>
-      <span style="color: #00d9ff; font-size: 18px;">Thank you for visiting RAG-Anything!</span>
+      <span style="color: #00d9ff; font-size: 18px;">感谢使用 RAG-in-a-Box!</span>
       <span style="font-size: 24px;">⭐</span>
     </div>
-    <div style="margin-top: 10px; color: #00d9ff; font-size: 16px;">Building the Future of Multimodal AI</div>
   </div>
 </div>

@@ -12,8 +12,9 @@ __pycache__/
 env/
 venv/
 
-*.env*
-.env_example
+.env
+.env.*
+!.env.example
 
 # Build / Distribution
 dist/
@@ -78,3 +79,9 @@ memory-bank/
 .claude/
 .cursor/
 CLAUDE.md
+
+# Node
+node_modules/
+
+# Uploads
+uploads/

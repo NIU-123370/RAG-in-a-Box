@@ -52,6 +52,7 @@ rag_storage*/
 examples/input/
 examples/output/
 output*/
+db/
 
 # Miscellaneous
 .DS_Store
